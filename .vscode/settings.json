@@ -1,0 +1,26 @@
+{
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": false,
+
+    "scss.validate": false,
+    "css.validate": false,
+    "less.validate": false,
+    "stylelint.validate": ["css", "scss"],
+
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": "explicit",
+        "source.fixAll.stylelint": "explicit"
+    },
+    "workbench.tree.indent": 20,
+
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": true,
+        "source.fixAll.stylelint": true
+    },
+    "files.autoSaveDelay": 500,
+    "cSpell.words": [
+        "залогировать",
+        "продакшне",
+        "luxon"
+    ]
+}
